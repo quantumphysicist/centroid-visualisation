@@ -2,6 +2,12 @@
 
 An interactive, single-file HTML demo that teaches the **centroid** of a set of points — the arithmetic mean of their coordinates.
 
+## Interactive Demo
+
+👉 [Launch the Centroid Visualiser](https://quantumphysicist.github.io/centroid-visualisation/)
+
+Run the demo directly in your browser. No download or installation required.
+
 ![HTML5](https://img.shields.io/badge/HTML5-Canvas-orange) ![No Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## What is a Centroid?
